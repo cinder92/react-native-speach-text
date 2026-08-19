@@ -1,4 +1,5 @@
 
+
 # react-native-speach-text
 
 React Native Speach Text is a module that lets you translate plane text into a voice.
@@ -68,7 +69,7 @@ export default SpeachText extends Component{
   }
   
   _getAvailableVoices(){
-     RNSpeachText.supportedVoices((voices) => {
+     RNSpeachText.supportedVoices().then((voices) => {
         console.log(voices,'voices');
      });
   }
@@ -94,4 +95,3 @@ export default SpeachText extends Component{
 | RNSpeachText.supportedVoices((voices) => {}) | yes | no |
 
 ## Of courseeee, your PR are welcome :)
-  
